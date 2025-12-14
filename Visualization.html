@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+    #content {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+      padding: 20px;
+      justify-content: center;
+    }
+
+    #js {
+      display: flex;
+      flex-direction: row;
+    }
+    #UI {
+      display: flex;
+      flex-direction: column;
+    }
+  </style>
+</head>
+<body>
+
+
+<div id='content'
+><div style="background: #009900; color: white;
+text-align: center; margin-right: 5%;margin-left:
+5%; border-radius: 18px;">
+<h1>JS</h1>
+<div id='JS'>
+    <canvas id="chartJS"></canvas>
+    <div id="UI">
+    <label><input type="checkbox" value="Bemowo - dzielnica" checked> Bemowo - dzielnica</label>
+    <label><input type="checkbox" value="Białołęka - dzielnica" checked> Białołęka - dzielnica</label>
+    <label><input type="checkbox" value="Bielany - dzielnica" checked> Bielany - dzielnica</label>
+    <label><input type="checkbox" value="Mokotów - dzielnica" checked> Mokotów - dzielnica</label>
+    <label><input type="checkbox" value="Ochota - dzielnica" checked> Ochota - dzielnica</label>
+    <label><input type="checkbox" value="Praga-Południe - dzielnica" checked> Praga-Południe - dzielnica</label>
+    <label><input type="checkbox" value="Praga-Północ - dzielnica" checked> Praga-Północ - dzielnica</label>
+    <label><input type="checkbox" value="Rembertów - dzielnica" checked> Rembertów - dzielnica</label>
+    <label><input type="checkbox" value="Śródmieście - dzielnica" checked> Śródmieście - dzielnica</label>
+    <label><input type="checkbox" value="Targówek - dzielnica" checked> Targówek - dzielnica</label>
+    <label><input type="checkbox" value="Ursus - dzielnica" checked> Ursus - dzielnica</label>
+    <label><input type="checkbox" value="Ursynów - dzielnica" checked> Ursynów - dzielnica</label>
+    <label><input type="checkbox" value="Wawer - dzielnica" checked> Wawer - dzielnica</label>
+    <label><input type="checkbox" value="Wesoła - dzielnica" checked> Wesoła - dzielnica</label>
+    <label><input type="checkbox" value="Wilanów - dzielnica" checked> Wilanów - dzielnica</label>
+    <label><input type="checkbox" value="Włochy - dzielnica" checked> Włochy - dzielnica</label>
+    <label><input type="checkbox" value="Wola - dzielnica" checked> Wola - dzielnica</label>
+    <label><input type="checkbox" value="Żoliborz - dzielnica" checked> Żoliborz - dzielnica</label>
+    </div>
+    <script src="data.js"></script>
+    <script>
+  const ctx = document.getElementById('chartJS');
+
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Red', 'Blue', 'Yellow', 'Green', 'Purple', 'Orange'],
+      datasets: [{
+        label: '# of Votes',
+        data: [12, 19, 3, 5, 2, 3],
+        borderWidth: 1
+      }]
+    },
+    options: {
+      scales: {
+        y: {
+          beginAtZero: true
+        }
+      }
+    }
+  });
+</script>
+</div>
+</div>
+</div>
+
+</body>
